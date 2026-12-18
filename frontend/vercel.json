@@ -3,11 +3,11 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://energyai-hked.onrender.com/api/:path*"
+      "destination": "https://naswd-energyai.tail12c25a.ts.net/api/:path*"
     },
     {
       "source": "/actuator/:path*",
-      "destination": "https://energyai-hked.onrender.com/actuator/:path*"
+      "destination": "https://naswd-energyai.tail12c25a.ts.net/actuator/:path*"
     }
   ],
   "headers": [
